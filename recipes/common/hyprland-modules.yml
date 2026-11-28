@@ -22,6 +22,7 @@ modules:
         - hyprfm-git
         - hyprcursor-dracula-kde-git
         - hyprland-workspaces
+        - fuzzel
     - type: script
       scripts:
         - removeunprofessionalwallpapers.sh
