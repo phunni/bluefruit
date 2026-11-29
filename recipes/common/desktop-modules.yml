@@ -177,6 +177,10 @@ modules:
 
   - type: script
     snippets:
+    - "echo 'KEYMAP=uk' > /etc/vconsole.conf"
+
+  - type: script
+    snippets:
       - "touch /etc/sudoers.d/wheel"
       - "echo '%wheel ALL=(ALL:ALL) ALL' >> /etc/sudoers.d/wheel"
 
