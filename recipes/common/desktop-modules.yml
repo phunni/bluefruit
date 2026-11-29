@@ -201,6 +201,7 @@ modules:
 
   - type: pacman
     install:
-      packages: brscan5
+      packages:
+        - brscan5
 
   - from-file: common/fonts.yml
