@@ -117,6 +117,7 @@ modules:
         - fwupd
         - libappindicator-gtk3
         - zsh
+        - zsh-completions
         - easytag
         - libdvdcss
         - egl-wayland
@@ -162,6 +163,14 @@ modules:
         - loupe
         - nordic-theme
         - dracula-gtk-theme
+        - libdecor
+        - lib32-libdecor
+        - vorbis-tools
+        - flatpak
+        - bluetuith
+        - mangohud
+        - lib32-mangohud
+        - steam
 
   - type: pacman
     install:
@@ -190,22 +199,8 @@ modules:
       packages:
         - jdk21-openjdk
 
-
-
-    #Java
-#   - type: dnf
-#     install:
-#       packages:
-#        #- temurin-8-jdk-8.0.512.0.0.9-0.x86_64.rpm
-#        - temurin-11-jdk-11.0.33.0.0.10-0.x86_64.rpm
-#        #- https://packages.adoptium.net/artifactory/rpm/fedora/45/x86_64/Packages/temurin-17-jdk-17.0.21.0.0.9-0.x86_64.rpm
-#        #- https://packages.adoptium.net/artifactory/rpm/fedora/45/x86_64/Packages/temurin-21-jdk-21.0.13.0.0.9-0.x86_64.rpm
-#        #- https://packages.adoptium.net/artifactory/rpm/fedora/45/x86_64/Packages/temurin-25-jdk-25.0.5.0.0.8-0.x86_64.rpm
-#        - maven
-#
-#   - type: dnf
-#     install:
-#       packages:
-#         - brscan5-1.8.0-0.x86_64.rpm
+  - type: pacman
+    install:
+      packages: brscan5
 
   - from-file: common/fonts.yml
