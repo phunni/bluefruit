@@ -32,6 +32,8 @@ modules:
         - easyeffects
         - easyeffects
         - alsa-oss
+        - alsa-utils
+        - alsa-firmware
         # Network
         - wget
         # Bluetooth
@@ -171,6 +173,35 @@ modules:
         - mangohud
         - lib32-mangohud
         - steam
+        - cpupower
+        - zenity
+        - winetricks
+        - wine-gecko
+        - wine-mono
+        - protontricks
+        - pkgconf
+        - firefox
+        - firefox-i18n-en-gb
+        - calibre
+        # Games
+        - minecraft-launcher
+        - shattered-pixel-dungeon
+        - oolite
+        - heroic-games-launcher
+        # Music
+        - musescore
+        - libation
+        - vlc
+        - vlc-gui-skins2
+
+  # Cups
+  - type: pacman
+    install:
+      packages:
+       - cups
+       - cups-pdf
+       - ghostscript
+       - lib32-libcurl-compat
 
   - type: pacman
     install:
