@@ -230,9 +230,9 @@ modules:
       packages:
         - jdk21-openjdk
 
-  - type: pacman
-    install:
-      packages:
-        - brscan5
+  #- type: pacman
+  #  install:
+  #    packages:
+  #      - brscan5
 
   - from-file: common/fonts.yml
