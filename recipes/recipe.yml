@@ -67,12 +67,10 @@ modules:
 - type: pacman
   install:
     packages:
-      - pavucontrol
       - udiskie
-      - beeper-bin
+      # another casualty of opt... - beeper-bin
       - pipes-rs-bin
       - element-desktop
-      - cosign
 
 - from-file: common/dev-modules.yml
 
