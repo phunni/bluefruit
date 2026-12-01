@@ -36,3 +36,4 @@ modules:
         - ttf-gentium
         - ttf-gentium-plus
         - texlive-fontsextra
+        - nerd-fonts
