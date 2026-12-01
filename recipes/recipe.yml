@@ -63,6 +63,19 @@ modules:
     - source: system/etc
       destination: /etc
 
+# Fjola specific packages
+- type: pacman
+  install:
+    packages:
+      - pavucontrol
+      - udiskie
+      - beeper-bin
+      - pipes-rs-bin
+      - element-desktop
+      - cosign
+
+- from-file: common/dev-modules.yml
+
 - type: signing # this sets up the proper policy & signing files for signed images to work fully
 - type: script
   snippets:
