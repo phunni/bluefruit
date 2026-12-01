@@ -96,10 +96,6 @@ modules:
         # CLI editor
         - nano
 
-  - type: script
-    snippets:
-    - "pacman -S --overwrite sdlpop"
-
   - from-file: common/sddm-modules.yml
   - type: pacman
     install:
