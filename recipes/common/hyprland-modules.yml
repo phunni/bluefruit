@@ -22,7 +22,22 @@ modules:
         - hyprfm-git
         - hyprcursor-dracula-kde-git
         - hyprland-workspaces
+        - hyprpicker
+        - hyprshade
+        - hyprshot
+        - hyprpwcenter
+        - hyprsysteminfo
+        - hyprqt6engine
+        - clipse
+        - gamescope
+        - qt5-wayland
+        - mako
         - fuzzel
+        - xorg-xwayland
+        - wev
+        - grim
+        - slurp
+        - wtype
     - type: script
       scripts:
         - removeunprofessionalwallpapers.sh
