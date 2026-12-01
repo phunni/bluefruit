@@ -95,6 +95,7 @@ modules:
         - zram-generator
         # CLI editor
         - nano
+        - sdlpop
 
   - from-file: common/sddm-modules.yml
   - type: pacman
