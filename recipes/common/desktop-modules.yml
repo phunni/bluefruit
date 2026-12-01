@@ -128,7 +128,6 @@ modules:
         - fox
         - zip
          # Hunnisett generic despktop apps
-        - chromium
         - wmname
         - perf
         - sshfs
