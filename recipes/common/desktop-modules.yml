@@ -193,7 +193,33 @@ modules:
         - libation
         - vlc
         - vlc-gui-skins2
-
+        - udiskie
+        - pipes-rs-bin
+        - element-desktop
+        - android-udev
+        - android-file-transfer
+        - clojure
+        - git-lfs
+        - gitflow-next-bin
+        - gradle
+        - maven
+        - meld
+        - tiled
+        - leiningen
+        - mono
+        - gdx-skin-composer
+        - gdx-liftoff
+        - groovy
+        - openjdk-doc
+        - openjdk-src
+        - jdk21-jetbrains-bin
+        - intellij-idea-community-edition
+        - qemu-full
+        - aseprite-bin
+        - tabularis-bin
+        - jdk-temurin
+        - jdk8-openjdk
+        - jdk11-openjdk
   # Cups
   - type: pacman
     install:

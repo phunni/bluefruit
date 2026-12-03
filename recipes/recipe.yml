@@ -63,14 +63,14 @@ modules:
     - source: system/etc
       destination: /etc
 
-# Fjola specific packages
+#Fjola specific packages
 #- type: pacman
 #  install:
 #    packages:
 #      - udiskie
       # another casualty of opt... - beeper-bin
       #- pipes-rs-bin
-      # - element-desktop
+      #- element-desktop
 
 #- from-file: common/dev-modules.yml
 
