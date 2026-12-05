@@ -80,9 +80,10 @@ modules:
      - yoshimi
      - vcvrack
      - frescobaldi
-     - audiveris
+     #- audiveris
      - lilypond
-     - nted
+    # - nted
+    # - nted-docs
 
 
 - from-file: common/dev-modules.yml
