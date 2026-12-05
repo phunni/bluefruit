@@ -95,11 +95,6 @@ modules:
         - zram-generator
         # CLI editor
         - nano
-
-  - from-file: common/sddm-modules.yml
-  - type: pacman
-    install:
-      packages:
         - screen
         - p7zip
         - unrar
@@ -220,26 +215,20 @@ modules:
         - jdk-temurin
         - jdk8-openjdk
         - jdk11-openjdk
-  # Cups
-  - type: pacman
-    install:
-      packages:
-       - cups
-       - cups-pdf
-       - ghostscript
-       - lib32-libcurl-compat
-
-  - type: pacman
-    install:
-      packages:
-        # NFS client setup
+        # CUPS
+        - cups
+        - cups-pdf
+        - ghostscript
+        - lib32-libcurl-compat
+         # NFS client setup
         - nfs-utils
-
-  - type: pacman
-    install:
-        packages:
         # AMD
         - lib32-vulkan-radeon
+        # Java
+        - jdk21-openjdk
+
+  - from-file: common/sddm-modules.yml
+
 
   - type: script
     snippets:
@@ -254,7 +243,7 @@ modules:
   - type: pacman
     install:
       packages:
-        - jdk21-openjdk
+
 
   #- type: pacman
   #  install:
