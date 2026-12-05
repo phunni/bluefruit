@@ -239,15 +239,9 @@ modules:
       - "touch /etc/sudoers.d/wheel"
       - "echo '%wheel ALL=(ALL:ALL) ALL' >> /etc/sudoers.d/wheel"
 
-  # Java
-  - type: pacman
-    install:
-      packages:
-
 
   #- type: pacman
   #  install:
   #    packages:
   #      - brscan5
-
   - from-file: common/fonts.yml
