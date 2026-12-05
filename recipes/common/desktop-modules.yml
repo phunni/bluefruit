@@ -184,6 +184,11 @@ modules:
         - shattered-pixel-dungeon
         - oolite
         - heroic-games-launcher
+        - boxtron
+        - proton-ge-custom-bin
+        - pkhex-bin
+        - sdl-jstest
+        - supertux
         # Music
         - musescore
         - libation

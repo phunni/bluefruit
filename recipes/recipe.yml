@@ -71,6 +71,19 @@ modules:
       # another casualty of opt... - beeper-bin
      - pipes-rs-bin
      - element-desktop
+     # Music/Audio
+     - fooyin-git
+     - fooyin-plugin-midi-git
+     - yabridge
+     - yabridgectl
+     - realtime-privileges
+     - yoshimi
+     - vcvrack
+     - frescobaldi
+     - audiveris
+     - lilypond
+     - nted
+
 
 - from-file: common/dev-modules.yml
 
