@@ -82,6 +82,7 @@ modules:
         # Containers
         - distrobox
         # Desktop environment
+        - gucharmap
         - obsidian-icon-theme
         - kvantum-qt5
         - kvantum
