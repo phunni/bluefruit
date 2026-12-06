@@ -179,7 +179,7 @@ modules:
         - firefox-i18n-en-gb
         - calibre
         # Games
-        - sdlpop
+        #- sdlpop
         - minecraft-launcher
         - shattered-pixel-dungeon
         - oolite
