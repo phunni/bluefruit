@@ -78,7 +78,7 @@ modules:
      - yabridgectl
      - realtime-privileges
      - yoshimi
-     - vcvrack
+     # opt - fooey! - vcvrack
      - frescobaldi
      #- audiveris
      - lilypond

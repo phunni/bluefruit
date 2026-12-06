@@ -151,7 +151,6 @@ modules:
         - hunspell-en_GB
         - meld
         - perl-rename
-        #- sdlpop
         - lf
         - zed
         - systemd-ui
@@ -180,6 +179,7 @@ modules:
         - firefox-i18n-en-gb
         - calibre
         # Games
+        - sdlpop
         - minecraft-launcher
         - shattered-pixel-dungeon
         - oolite
