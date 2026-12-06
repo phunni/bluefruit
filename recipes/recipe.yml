@@ -45,17 +45,17 @@ modules:
      #   "echo '%wheel ALL=(ALL:ALL) ALL' >> /etc/sudoers"
       # Set default language to English and generate locale
      - |
-      sed -i '/en_GB/s/^#*//' /etc/locale.gen
-      - "locale-gen"
-      - "echo 'LANG=en_GB.UTF-8' > /etc/locale.conf"
+     - "sed -i '/en_GB/s/^#*//' /etc/locale.gen"
+     - "locale-gen"
+     - "echo 'LANG=en_GB.UTF-8' > /etc/locale.conf"
       # Set nano as the default editor
-      - "echo 'VISUAL=nano\nEDITOR=nano' >> /etc/environment"
+     - "echo 'VISUAL=nano\nEDITOR=nano' >> /etc/environment"
       # Set gtk-nocsd by default
-            - "echo 'LD_PRELOAD=/usr/lib/libgtk-nocsd.so:/usr/lib/libappimage-scope.so' >> /etc/environment"
-            - "echo 'SHARUN_ALLOW_LD_PRELOAD=1' >> /etc/environment"
-            - "echo 'QT_QPA_PLATFORMTHEME=qt5ct' >> /etc/environment"
+     - "echo 'LD_PRELOAD=/usr/lib/libgtk-nocsd.so:/usr/lib/libappimage-scope.so' >> /etc/environment"
+     - "echo 'SHARUN_ALLOW_LD_PRELOAD=1' >> /etc/environment"
+     - "echo 'QT_QPA_PLATFORMTHEME=qt5ct' >> /etc/environment"
       # Add me to wheel
-      - "gpasswd -a paul wheel"
+     - "gpasswd -a paul wheel"
 - type: files
   files:
     - source: system/usr
