@@ -6,8 +6,8 @@ name: bluefruit
 description: This is my personal bluefruit OS image.
 
 # the base image to build on top of (FROM) and the version tag to use
-base-image: ghcr.io/phunni/arch-bootc
-image-version: latest #You can pin to a specific version of Fedora as wel
+base-image: ghcr.io/phunni/bluefruit-base
+image-version: latest
 
 # module configuration, executed in order
 # you can include multiple instances of the same module
@@ -19,19 +19,6 @@ modules:
    snippets:
      # Install all optional dependencies for xarchiver
      - "pacman -Syu --needed --noconfirm --asdeps $(expac -Ss '%o' xarchiver)"
-     - |
-      # Install usb-storage-optimized-async
-     - "wget --retry-connrefused --tries=30 https://raw.githubusercontent.com/fiftydinar/usb-storage-optimized-async/refs/heads/main/usb-storage-optimized-async-service -O /usr/bin/usb-storage-optimized-async-service && chmod +x /usr/bin/usb-storage-optimized-async-service && wget --tries=30 --retry-connrefused https://raw.githubusercontent.com/fiftydinar/usb-storage-optimized-async/refs/heads/main/usb-storage-optimized-async-udev -O /usr/bin/usb-storage-optimized-async-udev && chmod +x /usr/bin/usb-storage-optimized-async-udev && wget --tries=30 --retry-connrefused https://raw.githubusercontent.com/fiftydinar/usb-storage-optimized-async/refs/heads/main/usb-storage-optimized-async-service.service -O /usr/lib/systemd/system/usb-storage-optimized-async-service.service && wget --tries=30 --retry-connrefused https://raw.githubusercontent.com/fiftydinar/usb-storage-optimized-async/refs/heads/main/zz1-usb-storage-optimized-async-udev.rules -O /usr/lib/udev/rules.d/zz1-usb-storage-optimized-async-udev.rules && systemctl --system enable usb-storage-optimized-async-service.service"
-      # Sudo for wheel group
-     #- |
-     #   "echo '%wheel ALL=(ALL:ALL) ALL' >> /etc/sudoers"
-      # Set default language to English and generate locale
-     - |
-     - "sed -i '/en_GB/s/^#*//' /etc/locale.gen"
-     - "locale-gen"
-     - "echo 'LANG=en_GB.UTF-8' > /etc/locale.conf"
-      # Set nano as the default editor
-     - "echo 'VISUAL=nano\nEDITOR=nano' >> /etc/environment"
      - "echo 'QT_QPA_PLATFORMTHEME=qt5ct' >> /etc/environment"
       # Add me to wheel
      #- "gpasswd -a paul wheel"
