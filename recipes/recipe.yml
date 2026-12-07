@@ -33,7 +33,7 @@ modules:
   install:
    packages:
      - udiskie
-      # another casualty of opt... - beeper-bin
+     - beeper-bin
      - pipes-rs-bin
      - element-desktop
      # Music/Audio
