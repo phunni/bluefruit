@@ -6,14 +6,13 @@ name: bluefruit
 description: This is my personal bluefruit OS image.
 
 # the base image to build on top of (FROM) and the version tag to use
-base-image: ghcr.io/phunni/bluefruit-base
+base-image: ghcr.io/phunni/bluefruit-desktop
 image-version: latest
 
 # module configuration, executed in order
 # you can include multiple instances of the same module
 modules:
 #- from-file: common-modules.yml
-- from-file: common/desktop-modules.yml
 - from-file: common/hyprland-modules.yml
 -  type: script
    snippets:

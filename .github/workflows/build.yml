@@ -42,6 +42,20 @@ jobs:
       - name: Build Desktop Image
         uses: blue-build/github-action@v1.14
         with:
+          recipe: bluefruit-desktop.yml
+          cosign_private_key: ${{ secrets.SIGNING_SECRET }}
+          registry_token: ${{ github.token }}
+          pr_event_number: ${{ github.event.number }}
+          maximize_build_space: true
+
+
+  bluefruit:
+    needs: bluefruit-desktop
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build Blufruit Image
+        uses: blue-build/github-action@v1.14
+        with:
           recipe: recipe.yml
           cosign_private_key: ${{ secrets.SIGNING_SECRET }}
           registry_token: ${{ github.token }}

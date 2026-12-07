@@ -1,15 +1,14 @@
-# yaml-language-server: $schema=https://schema.blue-build.org/module-stage-list-v1.json
+# yaml-language-server: $schema=https://schema.blue-build.org/recipe-v1.json
+# image will be published to ghcr.io/<user>/<name>
+name: bluefruit-desktop
+# description will be included in the image's metadata
+description: Base image for all bluefruit OS desktop images.
+
+# the base image to build on top of (FROM) and the version tag to use
+base-image: ghcr.io/phunni/bluefruit-base
+image-version: latest
+
 modules:
-  - type: files
-    files:
-      - source: keys/phunnimonkey-pub.asc
-        destination: /opt/phunnimonkey-pub.asc
-  - type: script
-    snippets:
-    - "echo '[multilib] \nServer = https://mirror.cj2.nl/archlinux/$repo/os/$arch' >> /etc/pacman.conf"
-    - "echo '[redfruit] \nServer = https://pacman.redfruit.co.uk/' >> /etc/pacman.conf"
-    - "pacman-key --add /opt/phunnimonkey-pub.asc"
-    - "pacman-key --lsign-key 098593C2BD619DB55074837D90432592AFF15CCA"
   - type: pacman
     install:
       packages:
@@ -227,3 +226,4 @@ modules:
   #    packages:
   #      - brscan5
   - from-file: common/fonts.yml
+  - type: signing # this sets up the proper policy & signing files for signed images to work fully
