@@ -43,7 +43,7 @@ modules:
      - yabridgectl
      - realtime-privileges
      - yoshimi
-     # opt - fooey! - vcvrack
+     - vcvrack
      - frescobaldi
      #- audiveris
      - lilypond
