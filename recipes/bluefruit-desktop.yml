@@ -9,6 +9,10 @@ base-image: ghcr.io/phunni/bluefruit-base
 image-version: latest
 
 modules:
+  - type: files
+    files:
+    - source: keys/phunnimonkey-pub.asc
+      destination: /usr/lib/opt/phunnimonkey-pub.asc
   - type: pacman
     install:
       packages:

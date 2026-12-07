@@ -14,10 +14,6 @@ modules:
     - "echo '[redfruit] \nServer = https://pacman.redfruit.co.uk/' >> /etc/pacman.conf"
     - "pacman-key --add /opt/phunnimonkey-pub.asc"
     - "pacman-key --lsign-key 098593C2BD619DB55074837D90432592AFF15CCA"
-- type: files
-  files:
-    - source: keys/phunnimonkey-pub.asc
-      destination: /usr/lib/opt/phunnimonkey-pub.asc
 - type: script
   snippets:
     - |
