@@ -17,7 +17,7 @@ modules:
 - type: files
   files:
     - source: keys/phunnimonkey-pub.asc
-      destination: /opt/phunnimonkey-pub.asc
+      destination: /usr/lib/opt/phunnimonkey-pub.asc
 - type: script
   snippets:
     - |
