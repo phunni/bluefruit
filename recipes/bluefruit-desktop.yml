@@ -241,6 +241,8 @@ modules:
       - cups.service
       - cpupower.service
       - nfs-client.target
+      - rpcbind.service
+      - rpc-statd.service
       - systemd-timesyncd.service
 
 
