@@ -45,10 +45,10 @@ modules:
      - yoshimi
      - vcvrack-bin
      - frescobaldi
-     #- audiveris
+     - audiveris
      - lilypond
-    # - nted
-    # - nted-docs
+     - nted
+     - nted-docs
 
 
 - from-file: common/dev-modules.yml
