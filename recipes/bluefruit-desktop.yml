@@ -140,7 +140,7 @@ modules:
         - wl-clipboard
         - gimp
         - handbrake
-        #- pix
+        - pix
         - mailspring-bin
         - lsdesktopf
         - dmidecode
@@ -231,9 +231,9 @@ modules:
       - "echo '%wheel ALL=(ALL:ALL) ALL' >> /etc/sudoers.d/wheel"
 
 
-  #- type: pacman
-  #  install:
-  #    packages:
-  #      - brscan5
+  - type: pacman
+    install:
+      packages:
+        - brscan5
   - from-file: common/fonts.yml
   - type: signing # this sets up the proper policy & signing files for signed images to work fully
