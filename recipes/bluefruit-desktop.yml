@@ -241,6 +241,7 @@ modules:
       - cups.service
       - cpupower.service
       - nfs-client.target
+      - systemd-timesyncd.service
 
 
   - from-file: common/fonts.yml
