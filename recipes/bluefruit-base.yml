@@ -20,4 +20,5 @@ modules:
     - "echo 'LANG=en_GB.UTF-8' > /etc/locale.conf"
     # Set nano as the default editor
     - "echo 'VISUAL=nano\nEDITOR=nano' >> /etc/environment"
+    - "timedatectl set-ntp true"
 - type: signing # this sets up the proper policy & signing files for signed images to work fully
