@@ -244,6 +244,7 @@ modules:
       - rpcbind.service
       - rpc-statd.service
       - systemd-timesyncd.service
+      - sshd.service
 
 
   - from-file: common/fonts.yml
