@@ -50,8 +50,18 @@ modules:
      - nted
      - nted-docs
 
+- type: default-flatpaks
+  configurations:
+    - scope: user
+      install:
+        - io.itch.itch
 
 - from-file: common/dev-modules.yml
+
+- type: systemd
+  system:
+    enabled:
+      - users-groups-fjola.service
 
 - type: signing # this sets up the proper policy & signing files for signed images to work fully
 - type: script
