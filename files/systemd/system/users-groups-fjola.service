@@ -7,3 +7,7 @@ Description=Create users on fjola.monkeypower.co.uk
 Type=oneshot
 ExecStart=/usr/bin/setupUsers.sh paul users wheel cups
 ExecStart=/usr/bin/setupUsers.sh bottom users weaver
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

@@ -9,7 +9,7 @@ Before=sddm.service
 
 [Service]
 Type=oneshot
-ExecStart=/usr/bin/sddm/sddm-useradd
+ExecStart=/usr/bin/sddm-useradd
 RemainAfterExit=yes
 
 [Install]
