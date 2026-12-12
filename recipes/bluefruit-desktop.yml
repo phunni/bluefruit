@@ -246,6 +246,7 @@ modules:
       - systemd-timesyncd.service
       - sshd.service
       - systemd-networkd.service
+      - system-flatpak-setup-timer
 
 
   - from-file: common/fonts.yml
