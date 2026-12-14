@@ -59,7 +59,7 @@ modules:
 - type: systemd
   system:
     enabled:
-       - system-flatpak-setup-timer
+       - system-flatpak-setup.timer
 
 - from-file: common/dev-modules.yml
 
