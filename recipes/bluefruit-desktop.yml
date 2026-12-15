@@ -46,10 +46,10 @@ modules:
         # Network
         - wget
         # Bluetooth
-        - bluez
-        - bluez-obex
-        - bluez-mesh
-        - bluez-utils
+        #- bluez
+        #- bluez-obex
+        #- bluez-mesh
+        #- bluez-utils
         # Font
         - noto-fonts
         - noto-fonts-cjk
