@@ -246,6 +246,7 @@ modules:
       - systemd-timesyncd.service
       - sshd.service
       - systemd-networkd.service
+      - bootc-fetch-apply-updates.timer
 
 
   - from-file: common/fonts.yml
