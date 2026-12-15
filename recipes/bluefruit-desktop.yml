@@ -235,6 +235,19 @@ modules:
       packages:
         - brscan5
 
+  - type: default-flatpaks
+    configurations:
+      - scope: user
+        install:
+          - io.itch.itch
+          - com.discordapp.Discord
+          - org.shotcut.Shotcut
+
+  - type: systemd
+    system:
+      enabled:
+         - system-flatpak-setup.timer
+
   - type: systemd
     system:
      enabled:

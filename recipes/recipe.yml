@@ -50,17 +50,6 @@ modules:
      - nted
      - nted-docs
 
-- type: default-flatpaks
-  configurations:
-    - scope: user
-      install:
-        - io.itch.itch
-
-- type: systemd
-  system:
-    enabled:
-       - system-flatpak-setup.timer
-
 - from-file: common/dev-modules.yml
 
 - type: systemd
