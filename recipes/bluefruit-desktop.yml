@@ -23,6 +23,7 @@ modules:
     install:
       packages:
         #GPU
+        - pkgfile
         - mesa
         - lib32-mesa
         - vulkan-radeon

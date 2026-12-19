@@ -49,6 +49,8 @@ modules:
      - lilypond
      - nted
      - nted-docs
+     - starship
+     - zen-browser-bin
 
 - from-file: common/dev-modules.yml
 
