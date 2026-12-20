@@ -38,3 +38,4 @@ modules:
         - texlive-fontsextra
         - nerd-fonts
         - ttf-unifontex-mono
+        - awesome-terminal-fonts
