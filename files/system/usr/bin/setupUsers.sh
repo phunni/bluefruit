@@ -1,7 +1,7 @@
 #!/bin/zsh
 user=$1
 
-getent passwd $user > /dev/null || useradd -m -G users,cups -s /bin/bash $user
+getent passwd $user > /dev/null || useradd -m -G users,cups -s /bin/zsh $user
 shift
 
 for arg in "$@"; do
