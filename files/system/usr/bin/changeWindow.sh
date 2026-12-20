@@ -44,4 +44,4 @@ selected=$(for k in "${(@k)menu_to_workspace}"; do
 done | fuzzel --dmenu)
 
 # Dispatch to workspace
-[[ -n "$selected" ]] && hyprctl dispatch workspace "${menu_to_workspace[$selected]}"
+[[ -n "$selected" ]] && hyprctl dispatch 'hl.dsp.focus({ workspace = "'${menu_to_workspace[$selected]}'" })'
