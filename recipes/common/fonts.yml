@@ -39,3 +39,4 @@ modules:
         - nerd-fonts
         - ttf-unifontex-mono
         - awesome-terminal-fonts
+        - awesome-terminal-fonts-patched
