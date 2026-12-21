@@ -61,7 +61,7 @@ modules:
 
 - type: os-release
   properties:
-    Pretty_Name: Bluefruit Fjola
+    PRETTY_NAME: Bluefruit Fjola
 
 - type: signing # this sets up the proper policy & signing files for signed images to work fully
 - type: script
