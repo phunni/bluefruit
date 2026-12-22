@@ -231,21 +231,23 @@ modules:
       - "touch /etc/sudoers.d/wheel"
       - "echo '%wheel ALL=(ALL:ALL) ALL' >> /etc/sudoers.d/wheel"
 
-  # The following is an attempt to try and fix the 'opt' issue
-  #- type: script
-  #  snippets:
-  #    - "rm /opt"
-  #    - "mkdir /opt"
+  #The following is an attempt to try and fix the 'opt' issue
+  - type: script
+    snippets:
+      - "rm /opt"
+      - "mkdir /opt"
 
   - type: pacman
     install:
       packages:
         - brscan5
+        - beeper-bin
 
-  #- type: script
-  #  snippets:
-  #    - "rmdir /opt"
-  #    - "ln -s /usr/lib/opt /opt"
+  - type: script
+    snippets:
+      - "mv /opt/* /usr/lib/opt/"
+      - "rmdir /opt"
+      - "ln -s /usr/lib/opt /opt"
 
   - type: default-flatpaks
     configurations:

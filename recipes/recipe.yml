@@ -33,7 +33,6 @@ modules:
   install:
    packages:
      - udiskie
-     - beeper-bin
      - pipes-rs-bin
      - element-desktop
      # Music/Audio
