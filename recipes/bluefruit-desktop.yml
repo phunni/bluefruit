@@ -244,9 +244,9 @@ modules:
 
   - type: script
     snippets:
-      #- "mv /opt/* /usr/lib/opt/"
-      - "rmdir /opt"
-      - "ln -s /usr/lib/opt /opt"
+      - "mv /opt/* /usr/lib/opt/"
+      #- "rmdir /opt"
+      #- "ln -s /usr/lib/opt /opt"
 
   - type: default-flatpaks
     configurations:
