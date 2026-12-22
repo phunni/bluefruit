@@ -1,5 +1,4 @@
 # yaml-language-server: $schema=https://schema.blue-build.org/recipe-v1.json
-# image will be published to ghcr.io/<user>/<name>
 name: bluefruit-desktop
 # description will be included in the image's metadata
 description: Base image for all bluefruit OS desktop images.
@@ -245,7 +244,7 @@ modules:
 
   - type: script
     snippets:
-      - "mv /opt/* /usr/lib/opt/"
+      #- "mv /opt/* /usr/lib/opt/"
       - "rmdir /opt"
       - "ln -s /usr/lib/opt /opt"
 
