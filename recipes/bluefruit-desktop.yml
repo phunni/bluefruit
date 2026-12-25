@@ -235,7 +235,7 @@ modules:
     #scripts:
     #  - preopt.sh
     snippets:
-      - "mount -o bind /opt /usr/lib/opt"
+      - "sudo mount -o bind /opt /usr/lib/opt"
 
   - type: pacman
     install:
@@ -249,7 +249,7 @@ modules:
     #scripts:
     #  - postopt.sh
     snippets:
-     - "umount /opt"
+     - "sudo umount /opt"
 
   - type: default-flatpaks
     configurations:
