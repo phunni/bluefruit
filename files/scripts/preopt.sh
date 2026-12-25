@@ -2,5 +2,5 @@
 
 set -oue pipefail
 
-rm /opt
-mkdir /opt
+#rm /opt
+mount -o bind /opt /usr/lib/opt
