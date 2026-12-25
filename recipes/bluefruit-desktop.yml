@@ -232,8 +232,10 @@ modules:
 
   #The following is an attempt to try and fix the 'opt' issue
   - type: script
-    scripts:
-      - preopt.sh
+    #scripts:
+    #  - preopt.sh
+    snippets:
+      - "mount -o bind /opt /usr/lib/opt"
 
   - type: pacman
     install:
@@ -244,8 +246,10 @@ modules:
         - openmw
 
   - type: script
-    scripts:
-      - postopt.sh
+    #scripts:
+    #  - postopt.sh
+    snippets:
+     - "umount /opt"
 
   - type: default-flatpaks
     configurations:
