@@ -48,8 +48,11 @@ modules:
      - lilypond
      - nted
      - nted-docs
+     # Other
      - starship
      - zen-browser-bin
+     - innoextract
+     - openmw
 
 - from-file: common/dev-modules.yml
 
