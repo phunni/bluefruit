@@ -69,6 +69,8 @@ modules:
     - "echo 'Date=$(date +%F_%T)' >> /usr/lib/os-release"
     - "archlinux-java set java-25-openjdk-wakefield"
 
+- from-file: common/plymouth.yml
+
 - type: signing # this sets up the proper policy & signing files for signed images to work fully
 - type: script
   snippets:
