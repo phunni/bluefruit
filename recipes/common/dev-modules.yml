@@ -27,3 +27,4 @@ modules:
       - jdk-temurin
       - jdk8-openjdk
       - jdk11-openjdk
+      - jdk-openjdk-wakefield
