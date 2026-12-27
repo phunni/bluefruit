@@ -10,4 +10,4 @@ modules:
     arch: x86_64
     kargs:
       - quiet
-     
+      - loglevel=3
