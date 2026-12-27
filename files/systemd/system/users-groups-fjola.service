@@ -5,7 +5,7 @@ Description=Create users on fjola.monkeypower.co.uk
 
 [Service]
 Type=oneshot
-ExecStart=/usr/bin/setupUsers.sh paul users wheel cups
+ExecStart=/usr/bin/setupUsers.sh paul users wheel cups libvirt storage
 RemainAfterExit=yes
 
 [Install]
