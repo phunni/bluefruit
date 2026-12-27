@@ -51,6 +51,7 @@ modules:
      # Other
      - starship
      - zen-browser-bin
+     - dnsmasq
 
 - from-file: common/dev-modules.yml
 
