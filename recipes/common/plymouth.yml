@@ -11,3 +11,4 @@ modules:
     kargs:
       - quiet
       - loglevel=3
+      - splash
