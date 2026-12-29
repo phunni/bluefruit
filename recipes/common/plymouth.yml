@@ -16,4 +16,4 @@ modules:
 
   - type: script
     snippets:
-      - "plymouth-set-default-theme -R spinner"
+      - "plymouth-set-default-theme spinner"
