@@ -12,3 +12,8 @@ modules:
       - quiet
       - loglevel=3
       - splash
+      - plymouth.use-simpledrm=0
+
+  - type: script
+    snippets:
+      - "plymouth-set-default-theme -R spinner"
