@@ -69,7 +69,7 @@ modules:
 
 - type: script
   snippets:
-    - "DATE=$(date +%F_%T); printf \nDATE=$DATE >> /etc/os-release"
+    - "DATE=$(date +%F_%T); echo -e \\nDATE=$DATE >> /etc/os-release"
     - "archlinux-java set java-25-openjdk-wakefield"
 
 - from-file: common/plymouth.yml
