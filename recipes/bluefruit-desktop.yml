@@ -258,6 +258,7 @@ modules:
           - io.itch.itch
           - com.discordapp.Discord
           - org.shotcut.Shotcut
+          - io.mrarm.mcpelauncher
 
   - type: systemd
     system:
