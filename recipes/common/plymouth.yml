@@ -16,4 +16,4 @@ modules:
 
   - type: script
     snippets:
-      - "plymouth-set-default-theme spinner"
+      - "plymouth-set-default-theme arch-boot-orbital-dot"
