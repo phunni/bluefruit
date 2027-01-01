@@ -237,11 +237,11 @@ modules:
    # snippets:
    #   - "sudo mount -o bind /opt /usr/lib/opt"
 
-  #- type: pacman
-  #  install:
-  #    packages:
-        #- brscan5
-   #     - beeper-bin
+  - type: pacman
+    install:
+      packages:
+        - brscan5
+        - beeper-bin
         #- innoextract
         #- openmw
 
