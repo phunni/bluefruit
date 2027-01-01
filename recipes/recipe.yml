@@ -60,6 +60,11 @@ modules:
     enabled:
       - users-groups-fjola.service
 
+- type: script
+  snippets:
+    - "rm /etc/os-release"
+    - "ln -s /usr/lib/os-release /etc/os-release"
+
 - type: os-release
   properties:
     PRETTY_NAME: Bluefruit Fjola
@@ -69,8 +74,8 @@ modules:
 
 - type: script
   snippets:
-    - "echo -e '\n' >> /etc/os-release"
-    - "DATE=$(date +%F_%T); echo -e DATE=$DATE >> /etc/os-release"
+    - "echo -e '\n' >> /usr/lib/os-release"
+    - "DATE=$(date +%F_%T); echo -e DATE=$DATE >> /usr/lib/os-release"
     - "archlinux-java set java-25-openjdk-wakefield"
 
 - from-file: common/plymouth.yml
