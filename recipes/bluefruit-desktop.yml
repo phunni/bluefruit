@@ -204,6 +204,7 @@ modules:
         - libation
         - vlc
         - vlc-gui-skins2
+        - vlc-plugin-dvd
         - udiskie
         - pipes-rs-bin
         - element-desktop
