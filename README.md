@@ -13,12 +13,12 @@ If you already have a bootc-based system (e.g. Fedora Vauxite), you can switch d
 
 First to the unsigned image (system will reboot):  
 ```sh
-sudo bootc switch --apply ghcr.io/fiftydinar/xfce-aerolike:latest
+sudo bootc switch --apply ghcr.io/phunni/bluefruit:latest
 ```
 
 Then to the signed image (system will reboot):  
 ```sh
-sudo bootc switch --enforce-container-sigpolicy --apply ghcr.io/fiftydinar/xfce-aerolike:latest
+sudo bootc switch --enforce-container-sigpolicy --apply ghcr.io/phunni/bluefruit:latest
 ```
 
 Then after boot for a clean /home state, create a new user and set a password:  
