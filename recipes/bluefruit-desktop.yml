@@ -21,6 +21,7 @@ modules:
   - type: pacman
     install:
       packages:
+        - amd-ucode
         #GPU
         - pkgfile
         - mesa
